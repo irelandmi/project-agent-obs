@@ -1,0 +1,27 @@
+You are summarizing Claude Code activity for a developer.
+
+Time range: $since to $until
+
+## Sessions ($session_count total, $total_messages messages, $total_tokens tokens)
+$sessions
+
+## Tool Usage
+$tool_counts
+
+## Projects Touched
+$projects
+
+## Repository Status (from gobs)
+$repos
+
+## Repo Activity (correlated with Claude sessions)
+$repo_activity
+
+---
+
+Based on the above data, provide a concise summary covering:
+1. **What was accomplished** — key tasks completed or progressed
+2. **Which projects changed** — and what kind of work (feature, bugfix, refactor, etc.)
+3. **Key decisions or patterns** — anything notable about the workflow
+
+Keep it concise and actionable. Focus on outcomes, not process.

@@ -1,0 +1,16 @@
+You are summarizing a single Claude Code session.
+
+Project: $project
+Branch: $branch
+Duration: $duration
+Messages: $message_count
+
+## Tool Usage
+$tool_summary
+
+## Conversation
+$conversation
+
+---
+
+Summarize what was accomplished in this session. Be specific about files changed, features added, or bugs fixed. Keep it to 2-3 sentences.
